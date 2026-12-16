@@ -26,8 +26,8 @@ is why what I ship holds up.
 Students match into encrypted voice calls, message each other and talk in community forums.
 Socket.IO handles matching and signaling, WebRTC Perfect Negotiation keeps calls connected, and
 Redis manages sessions and rate limits.<br>
-<sub>Next.js · Node.js · Express · PostgreSQL · Redis · Socket.IO · WebRTC</sub> &nbsp;
-[Live](https://openchat-stell.vercel.app/signup) · [Case study](https://hardik-portfolio-steel.vercel.app/work/openchat)
+<sub>Next.js 16 · Node.js · Express · PostgreSQL · Redis · Socket.IO · WebRTC</sub> &nbsp;
+[Live](https://openchat-stell.vercel.app/signup) · [Code](https://github.com/Hardik364/Vybe) · [Case study](https://hardik-portfolio-steel.vercel.app/work/openchat)
 
 **[FlexItOut](https://github.com/Hardik364/Bajaj_Hackathon)** — an AI fitness coach that runs in your browser<br>
 Built at the Bajaj Finserv Health Hackathon. TensorFlow.js tracks your pose from the webcam,
