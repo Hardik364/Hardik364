@@ -28,24 +28,24 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://openchat-stell.vercel.app/signup"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work/openchat-dark.png"><img alt="OpenChat: peer-to-peer voice for college students" src="./assets/work/openchat-light.png" width="100%"></picture></a>
-      <p>Students match into encrypted voice calls, message each other and talk in community forums. Socket.IO handles matching and signaling, WebRTC Perfect Negotiation keeps calls connected and Redis runs sessions and rate limits.</p>
+      <p>Encrypted voice calls, messages and forums for students. Socket.IO signaling, WebRTC Perfect Negotiation, Redis sessions.</p>
       <p><a href="https://openchat-stell.vercel.app/signup"><b>Live</b></a> &nbsp;·&nbsp; <a href="https://github.com/Hardik364/Vybe">Code</a> &nbsp;·&nbsp; <a href="https://hardik-portfolio-steel.vercel.app/work/openchat">Case study</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://flex-it-out-drab.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work/flexitout-dark.png"><img alt="FlexItOut: an AI fitness coach that counts reps and fixes your form in the browser" src="./assets/work/flexitout-light.png" width="100%"></picture></a>
-      <p>Built at the Bajaj Finserv Health Hackathon. TensorFlow.js tracks your pose from the webcam, counts reps and corrects your form live, all on the device. Levels, badges, streaks and challenges keep you coming back.</p>
+      <p>Hackathon build: TensorFlow.js tracks your pose on the device to count reps and fix form, with levels, badges and challenges.</p>
       <p><a href="https://flex-it-out-drab.vercel.app"><b>Live</b></a> &nbsp;·&nbsp; <a href="https://github.com/Hardik364/Bajaj_Hackathon">Code</a> &nbsp;·&nbsp; <a href="https://hardik-portfolio-steel.vercel.app/work/flexitout">Case study</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Hardik364/Kron"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work/kron-dark.png"><img alt="Kron: a SIEM built in Rust, with an app for on-call analysts" src="./assets/work/kron-light.png" width="100%"></picture></a>
-      <p>Collector, normalizer, stream processor, alerting, SOAR and compliance crates on Tokio, Axum and gRPC, plus a Flutter app for analysts on call.</p>
+      <p>Collector, normalizer, stream processor, alerting, SOAR and compliance crates on Tokio, Axum and gRPC.</p>
       <p><a href="https://github.com/Hardik364/Kron"><b>Code</b></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Hardik364/linkedin-post-studio"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work/post-studio-dark.png"><img alt="LinkedIn Post Studio: a Chrome extension that drafts five LinkedIn posts from one idea" src="./assets/work/post-studio-light.png" width="100%"></picture></a>
-      <p>A Manifest V3 side panel that drafts five LinkedIn posts from a topic and tone, edits them inline, schedules them and fills the composer for you. No keys, no servers.</p>
+      <p>Drafts five posts from one idea, edits and schedules them, then fills the composer. No keys, no servers.</p>
       <p><a href="https://github.com/Hardik364/linkedin-post-studio"><b>Code</b></a></p>
     </td>
   </tr>
@@ -70,28 +70,28 @@ Also: **[Leave Management](https://github.com/Hardik364/Employee-Leave-Managemen
 
 <table>
   <tr>
-    <td><b>Languages</b></td>
-    <td><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/languages-dark.svg"><img alt="JavaScript, TypeScript, Java" src="./assets/stack/languages-light.svg" height="40"></picture>&nbsp; <sub>+ SQL</sub></td>
+    <td><b>Languages</b><br><sub>+ SQL</sub></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/languages-dark.svg"><img alt="JavaScript, TypeScript, Java" src="./assets/stack/languages-light.svg" height="40"></picture></td>
   </tr>
   <tr>
-    <td><b>Frontend</b></td>
-    <td><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/frontend-dark.svg"><img alt="Next.js, React, Tailwind CSS" src="./assets/stack/frontend-light.svg" height="40"></picture>&nbsp; <sub>+ Framer Motion</sub></td>
+    <td><b>Frontend</b><br><sub>+ Framer Motion</sub></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/frontend-dark.svg"><img alt="Next.js, React, Tailwind CSS" src="./assets/stack/frontend-light.svg" height="40"></picture></td>
   </tr>
   <tr>
-    <td><b>Backend &amp; real-time</b></td>
-    <td><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/backend-dark.svg"><img alt="Node.js, Express" src="./assets/stack/backend-light.svg" height="40"></picture>&nbsp; <sub>+ REST · Socket.IO · WebRTC · LiveKit</sub></td>
+    <td><b>Backend &amp; real-time</b><br><sub>+ REST · Socket.IO · WebRTC · LiveKit</sub></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/backend-dark.svg"><img alt="Node.js, Express" src="./assets/stack/backend-light.svg" height="40"></picture></td>
   </tr>
   <tr>
     <td><b>Data</b></td>
     <td><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/data-dark.svg"><img alt="PostgreSQL, MongoDB, Redis, Kafka" src="./assets/stack/data-light.svg" height="40"></picture></td>
   </tr>
   <tr>
-    <td><b>AI / ML</b></td>
-    <td><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/ai-dark.svg"><img alt="TensorFlow" src="./assets/stack/ai-light.svg" height="40"></picture>&nbsp; <sub>+ OpenAI APIs · LangChain · RAG</sub></td>
+    <td><b>AI / ML</b><br><sub>+ OpenAI APIs · LangChain · RAG</sub></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/ai-dark.svg"><img alt="TensorFlow" src="./assets/stack/ai-light.svg" height="40"></picture></td>
   </tr>
   <tr>
-    <td><b>Cloud &amp; testing</b></td>
-    <td><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/cloud-dark.svg"><img alt="AWS, Docker, GitHub Actions, Vercel, Postman" src="./assets/stack/cloud-light.svg" height="40"></picture>&nbsp; <sub>+ Playwright</sub></td>
+    <td><b>Cloud &amp; testing</b><br><sub>+ Playwright</sub></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/cloud-dark.svg"><img alt="AWS, Docker, GitHub Actions, Vercel, Postman" src="./assets/stack/cloud-light.svg" height="40"></picture></td>
   </tr>
 </table>
 
